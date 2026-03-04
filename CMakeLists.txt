@@ -1,0 +1,14 @@
+idf_component_register(
+    SRCS 
+        "src/SCS.cpp"
+        "src/SCSerial.cpp"
+        "src/SMS_STS.cpp"
+        "src/SCSCL.cpp"
+        "src/HLSCL.cpp"
+    INCLUDE_DIRS 
+        "include"
+    REQUIRES 
+        driver
+        esp_timer
+        freertos
+)
